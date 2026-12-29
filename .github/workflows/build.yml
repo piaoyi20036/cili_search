@@ -51,3 +51,4 @@ jobs:
       version-name:   ${{ inputs.version_name || '' }}
       version-code:   ${{ inputs.version_code || '' }}
       release-on-tag: ${{ inputs.release_on_tag == false && 'false' || 'true' }}
+#
